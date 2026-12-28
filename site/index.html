@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dead Air</title>
+<meta name="claude:search" content="Dead Air is a photoreal music visualizer with no equalizer bars. Three ruined rooms, a hospital corridor, four gutted buildings seen from the crossroads between them and a security booth full of monitors, are lit by the beat, and the whole view swings from one room to the next like a turntable. Play one of three dark rap beats or drop in your own song. Post-apocalyptic, horror look; strong flashing lights with an option to reduce flashing.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="A music visualizer without bars. Three ruined rooms, lit by the beat.">
+<meta name="theme-color" content="#050706">
+<meta property="og:title" content="Dead Air">
+<meta property="og:description" content="Three ruined rooms, lit by the beat.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://dead-air-demo.vercel.app/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dead-air-demo.vercel.app/share.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23070a08'/%3E%3Crect x='4' y='13' width='24' height='6' rx='3' fill='%23d8ffe4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" aria-label="Three ruined rooms lit by the music"></canvas>
+<main id="intro">
+  <h1>Dead Air</h1>
+  <p>Three ruined rooms, lit by the beat.</p>
+  <div class="row"><button id="begin" class="big">Play</button><button data-soft class="opt" aria-pressed="false"><span></span>Reduce flashing</button></div>
+  <p class="warn">Strong flashing lights and a scare. Turn on Reduce flashing to soften both.</p>
+</main>
+<div id="ui">
+  <div class="rooms" role="group" aria-label="Room"><button data-room>Corridor</button><button data-room>Tower</button><button data-room>Booth</button></div>
+  <div class="deck">
+    <button id="play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="a" d="M7 4v16l13-8z"/><path class="b" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+    <details id="menu"><summary><span id="now"></span><em>Change song</em></summary>
+      <div class="pop"><div id="tracks"></div><label class="own">Your own song<input id="file" type="file" accept="audio/*"></label><button id="mic">Use the microphone</button></div></details>
+    <div class="opts"><button id="auto" class="opt" aria-pressed="true"><span></span>Auto swing</button><button data-soft class="opt" aria-pressed="false"><span></span>Reduce flashing</button><button id="full" class="opt plain">Full screen</button></div>
+  </div>
+  <div id="line"><div id="bar"></div></div>
+</div>
+<div id="note" role="status"></div>
+<p class="sorry">This needs WebGL 2, which this browser does not offer.</p>
+<script type="module" src="main.js"></script>
+</body>
+</html>
