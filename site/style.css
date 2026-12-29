@@ -14,6 +14,7 @@ h1{font-size:clamp(88px,14vw,230px);font-weight:900;line-height:.76;letter-spaci
 .big{background:var(--ink);color:#070a08;font-weight:900;font-size:32px;padding:10px 38px 8px;text-shadow:none;transition:background .15s}
 .big:hover{background:#fff}
 #intro .warn{font-size:19px;color:var(--dim)}
+#intro .by{font-size:19px;color:var(--dim);margin-top:4px}.by a{pointer-events:auto;color:inherit;text-underline-offset:3px;padding:8px 0}.by a:hover{color:#fff}
 .opt{display:flex;align-items:center;gap:9px;min-height:44px;white-space:nowrap;color:var(--dim)}
 .opt:hover,.rooms button:hover{color:#fff}
 .opt span{width:26px;height:8px;border-radius:4px;background:#39443c;transition:.15s}
