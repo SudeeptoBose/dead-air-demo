@@ -2,7 +2,7 @@
 
 A music visualizer with no bars: three ruined rooms lit by the song. A hospital corridor, four gutted buildings seen from flat on your back in the crossroads between them, and a security booth over a dead atrium, seen through a fisheye lens. The rooms are three wedges of one turntable, so changing scene swings the whole world left to right.
 
-`site/` is the deployable folder. Static files, no build step, no library. On Vercel, set the root directory to `site`. To see it on your own computer, run `python serve.py` and open http://localhost:8791.
+`site/` is the deployable folder. Static files, no build step, no library. `vercel.json` tells Vercel to serve it, so the project's settings can stay as they are. Live at https://dead-air-demo-xi.vercel.app, which is also the address in the share picture tags. To see it on your own computer, run `python serve.py` and open http://localhost:8791.
 
 - `blender/` models and renders the rooms in Cycles. Everything is made in code: procedural materials with bump, normal and displacement detail. Each lamp is its own light group, so one render gives one picture per lamp. `clay.py` makes a quick grey preview (`blender -b -P clay.py -- <scene> <camera>`) for choosing an angle before the long render.
 - `blender/bake.py` turns those into pictures; `tools/pack.py <pictures> site` makes the WebP files (`p/` full size, `s/` for phones).
